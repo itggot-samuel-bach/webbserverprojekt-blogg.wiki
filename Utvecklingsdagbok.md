@@ -9,3 +9,16 @@
 
 **# Vad ska jag göra nästa gång:#**
 ## Nästa gång skall jag jobba vidare och färdigställa skissen på min blogg. Om tid finns vilket jag anser att det ska, så kommer jag börja arbeta på själv sidan inom kodaspekten. ##
+
+
+**# Datum:#**
+## 2019-02-21 ##
+
+**# Vad har du gjort: #**
+## Jag har färdigställt skisserna samt börjat med preliminära steg på hemsidan. ##
+
+**# Vilka problem jag hade: #**
+## Jag har stött på problem i form av att börja. Att börja med projektet och komma igång med kodningen var det största problemet jag stötte på idag då jag var tvungen att strukturera mycket innan.##
+
+**# Vad ska jag göra nästa gång:#**
+## Nästa gång skall jag jobba vidare på kodningen och utvecklingen av hemsidan och förhoppningsvis komma en bra bit på vägen till en funktionell sida. Föredragbart skulle jag vilja att login aspekten av sidan skulle fungera. ##
