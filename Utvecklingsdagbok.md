@@ -22,3 +22,29 @@
 
 **# Vad ska jag göra nästa gång:#**
 ## Nästa gång skall jag jobba vidare på kodningen och utvecklingen av hemsidan och förhoppningsvis komma en bra bit på vägen till en funktionell sida. Föredragbart skulle jag vilja att login aspekten av sidan skulle fungera. ##
+
+
+**# Datum:#**
+## 2019-02-28 ##
+
+**# Vad har du gjort: #**
+## Jag har jobbat vidare med hemsidan ##
+
+**# Vilka problem jag hade: #**
+## Problemen jag stött på var css:en som inte ville fungera.##
+
+**# Vad ska jag göra nästa gång:#**
+## Nästa gång skall jag försöka fixa css:en så att den fungerar. ##
+
+
+**# Datum:#**
+## 2019-03-12 ##
+
+**# Vad har du gjort: #**
+## Jag har gjort om hela sidan och kommit långt på det. Inloggning, utloggning och skapandet av konto  fungerar. ##
+
+**# Vilka problem jag hade: #**
+## Problemen jag stötte på var att jag var tvungen att starta om då mitt koncept inte fungerade.##
+
+**# Vad ska jag göra nästa gång:#**
+## Nästa gång skall jag vara iprincip klar och jobba så att jag enbart kan fokusera på förbättrningar av olika sorter. ##
