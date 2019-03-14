@@ -48,3 +48,17 @@
 
 **# Vad ska jag göra nästa gång:#**
 ## Nästa gång skall jag vara iprincip klar och jobba så att jag enbart kan fokusera på förbättrningar av olika sorter. ##
+
+
+**# Datum:#**
+## 2019-03-14 ##
+
+**# Vad har du gjort: #**
+## Jag har fått post:s att fungera med både bilder och text ##
+
+**# Vilka problem jag hade: #**
+## Problemen jag stötte på var att få det att fungera att ladda upp bilder. ##
+
+**# Vad ska jag göra nästa gång:#**
+## Nästa gång kommer inte vara på lektionstid. På denna tiden kommer jag att färdigställa sidan helt och på så sätt bli klar med den.  ##
+
