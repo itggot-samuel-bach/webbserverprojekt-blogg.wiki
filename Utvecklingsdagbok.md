@@ -62,3 +62,16 @@
 **# Vad ska jag göra nästa gång:#**
 ## Nästa gång kommer inte vara på lektionstid. På denna tiden kommer jag att färdigställa sidan helt och på så sätt bli klar med den.  ##
 
+
+**# Datum:#**
+## 2019-03-17 ##
+
+**# Vad har du gjort: #**
+## Jag har blivit färdig med alla aspekter av sidan. ##
+
+**# Vilka problem jag hade: #**
+## Att få profilsidan att fungera. ##
+
+**# Vad ska jag göra nästa gång:#**
+## Detta var sista gången.  ##
+
